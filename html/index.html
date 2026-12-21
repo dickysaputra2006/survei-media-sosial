@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda | Survei Media Sosial Mahasiswa</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { overscroll-behavior: none; }
+    body { overflow-x: clip; }
+    img { max-width: 100%; }
+    body { font-family: Arial, sans-serif; margin: 0; background: #f0f9ff; color: #1e293b; line-height: 1.6; }
+    header { background: #0e7490; color: white; padding: 20px; text-align: center; }
+    header h1 { margin: 0 0 10px; }
+    nav a { margin: 0 15px; color: white; font-weight: bold; text-decoration: none; }
+    nav a:hover, nav a.aktif { text-decoration: underline; }
+    main { max-width: 900px; margin: 30px auto; padding: 0 20px; }
+    h2 { color: #0e7490; border-bottom: 2px solid #67e8f9; padding-bottom: 4px; }
+    .kartu { background: white; border-radius: 8px; padding: 16px 20px; margin-bottom: 16px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+    .angka { font-size: 28px; font-weight: bold; color: #0e7490; }
+    table { width: 100%; border-collapse: collapse; background: white; }
+    th, td { border: 1px solid #cbd5e1; padding: 8px; text-align: left; }
+    th { background: #0e7490; color: white; }
+    tbody tr:nth-child(even) { background: #ecfeff; }
+    .tabel-wadah { overflow-x: auto; }
+    form label { display: block; margin-top: 12px; font-weight: bold; }
+    input, select, textarea { width: 100%; padding: 8px; margin-top: 4px; border: 1px solid #94a3b8; border-radius: 4px; font-family: inherit; }
+    .pilihan label { display: inline; font-weight: normal; margin-right: 12px; }
+    .pilihan input { width: auto; }
+    button { margin-top: 16px; background: #0e7490; color: white; border: none; padding: 10px 24px; border-radius: 4px; font-size: 16px; cursor: pointer; }
+    button:hover { background: #155e75; }
+    .sumber { font-size: 13px; color: #64748b; }
+    footer { text-align: center; padding: 15px; background: #0f4c57; color: white; margin-top: 30px; }
+    @media (max-width: 600px) {
+      nav a { display: inline-block; margin: 4px 8px; }
+      header h1 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Survei Media Sosial Mahasiswa</h1>
+    <nav>
+      <a href="index.html" class="aktif">Beranda</a>
+      <a href="data.html">Data</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+  </header>
+  <main>
+    <h2>Tentang Proyek</h2>
+    <div class="kartu">
+      <p>Media sosial sudah jadi bagian dari keseharian mahasiswa: untuk hiburan, komunikasi, belajar, sampai belanja. Namun media sosial juga dirancang untuk membuat kita terus menggulir layar, sehingga waktu yang terpakai sering lebih lama dari yang kita sadari.</p>
+      <p>Proyek ini mengumpulkan data contoh kebiasaan media sosial 20 responden mahasiswa, lalu menganalisisnya dengan program Python: berapa jam per hari mereka bermedia sosial, platform apa yang paling sering dipakai, dan untuk tujuan apa. Hasil analisis ditampilkan di halaman <a href="data.html">Data</a>.</p>
+    </div>
+
+    <h2>Media Sosial di Indonesia</h2>
+    <div class="grid">
+      <div class="kartu"><div class="angka">167 juta+</div>pengguna media sosial aktif (60% penduduk)</div>
+      <div class="kartu"><div class="angka">3 jam 14 menit</div>rata-rata waktu di media sosial per hari</div>
+      <div class="kartu"><div class="angka">127 juta</div>pengguna TikTok, terbesar di dunia</div>
+      <div class="kartu"><div class="angka">87%</div>Gen Z pernah mengalami FOMO karena media sosial</div>
+    </div>
+    <p class="sumber">Sumber: Modul Pertemuan 9 TIF07, mengutip We Are Social (2024–2025) dan IPSOS (2024).</p>
+
+    <h2>Dampak yang Perlu Diwaspadai</h2>
+    <div class="kartu">
+      <ul>
+        <li><strong>FOMO (Fear of Missing Out):</strong> cemas merasa tertinggal karena melihat "momen terbaik" orang lain.</li>
+        <li><strong>Adiksi:</strong> notifikasi, scroll tanpa batas, dan autoplay membuat kita sulit berhenti.</li>
+        <li><strong>Filter bubble:</strong> algoritma hanya menampilkan konten yang sesuai minat kita, sehingga sudut pandang menyempit.</li>
+        <li><strong>Gangguan tidur dan konsentrasi:</strong> penggunaan berlebihan berkaitan dengan tidur yang kurang dan fokus belajar yang menurun.</li>
+      </ul>
+    </div>
+
+    <h2>Tips Bermedia Sosial dengan Sehat</h2>
+    <div class="kartu">
+      <ol>
+        <li>Pantau waktu layar lewat fitur Screen Time (iPhone) atau Digital Wellbeing (Android).</li>
+        <li>Matikan notifikasi yang tidak penting.</li>
+        <li>Buat waktu bebas layar, misalnya 1 jam sebelum tidur.</li>
+        <li>Tanyakan pada diri sendiri sebelum membuka aplikasi: "Apa tujuan saya membuka ini?"</li>
+        <li>Unfollow akun yang membuat cemas atau iri, dan ikuti akun yang mendidik.</li>
+      </ol>
+    </div>
+
+    <h2>Anggota Kelompok</h2>
+    <div class="tabel-wadah">
+      <table>
+        <thead>
+          <tr><th>No</th><th>Nama</th><th>NIM</th><th>Kelas</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Bramanda Putra Hungcy (Ketua)</td><td>2404014</td><td>A</td></tr>
+          <tr><td>2</td><td>Dicky Saaputra</td><td>2404033</td><td>B</td></tr>
+          <tr><td>3</td><td>Gusti Owen E.P.</td><td>2404035</td><td>B</td></tr>
+          <tr><td>4</td><td>Alpedro Sellodisva</td><td>2404015</td><td>A</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+  <footer><p>&copy; 2026 Kelompok 14 — Komputer dan Masyarakat (TIF07) IAHN-TP Palangka Raya</p></footer>
+</body>
+</html>

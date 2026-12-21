@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak | Survei Media Sosial Mahasiswa</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { overscroll-behavior: none; }
+    body { overflow-x: clip; }
+    img { max-width: 100%; }
+    body { font-family: Arial, sans-serif; margin: 0; background: #f0f9ff; color: #1e293b; line-height: 1.6; }
+    header { background: #0e7490; color: white; padding: 20px; text-align: center; }
+    header h1 { margin: 0 0 10px; }
+    nav a { margin: 0 15px; color: white; font-weight: bold; text-decoration: none; }
+    nav a:hover, nav a.aktif { text-decoration: underline; }
+    main { max-width: 900px; margin: 30px auto; padding: 0 20px; }
+    h2 { color: #0e7490; border-bottom: 2px solid #67e8f9; padding-bottom: 4px; }
+    .kartu { background: white; border-radius: 8px; padding: 16px 20px; margin-bottom: 16px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+    .angka { font-size: 28px; font-weight: bold; color: #0e7490; }
+    table { width: 100%; border-collapse: collapse; background: white; }
+    th, td { border: 1px solid #cbd5e1; padding: 8px; text-align: left; }
+    th { background: #0e7490; color: white; }
+    tbody tr:nth-child(even) { background: #ecfeff; }
+    .tabel-wadah { overflow-x: auto; }
+    form label { display: block; margin-top: 12px; font-weight: bold; }
+    input, select, textarea { width: 100%; padding: 8px; margin-top: 4px; border: 1px solid #94a3b8; border-radius: 4px; font-family: inherit; }
+    .pilihan label { display: inline; font-weight: normal; margin-right: 12px; }
+    .pilihan input { width: auto; }
+    button { margin-top: 16px; background: #0e7490; color: white; border: none; padding: 10px 24px; border-radius: 4px; font-size: 16px; cursor: pointer; }
+    button:hover { background: #155e75; }
+    .sumber { font-size: 13px; color: #64748b; }
+    footer { text-align: center; padding: 15px; background: #0f4c57; color: white; margin-top: 30px; }
+    @media (max-width: 600px) {
+      nav a { display: inline-block; margin: 4px 8px; }
+      header h1 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Survei Media Sosial Mahasiswa</h1>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="data.html">Data</a>
+      <a href="kontak.html" class="aktif">Kontak</a>
+    </nav>
+  </header>
+  <main>
+    <h2>Isi Survei Media Sosial</h2>
+    <div class="kartu">
+      <p>Bantu kami melengkapi data dengan mengisi survei singkat ini. Gunakan nama panggilan saja, tidak perlu nama lengkap.</p>
+      <form action="#" method="post">
+        <label for="nama">Nama panggilan</label>
+        <input type="text" id="nama" name="nama" placeholder="Contoh: Budi" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+
+        <label for="platform">Platform yang paling sering dipakai</label>
+        <select id="platform" name="platform" required>
+          <option value="">-- Pilih platform --</option>
+          <option>TikTok</option>
+          <option>Instagram</option>
+          <option>YouTube</option>
+          <option>WhatsApp</option>
+          <option>X (Twitter)</option>
+          <option>Facebook</option>
+          <option>Lainnya</option>
+        </select>
+
+        <label for="jam">Rata-rata jam bermedia sosial per hari</label>
+        <input type="number" id="jam" name="jam" min="0" max="24" step="0.5" placeholder="Contoh: 3.5" required>
+
+        <label>Tujuan utama bermedia sosial</label>
+        <div class="pilihan">
+          <label><input type="radio" name="tujuan" value="Hiburan" required> Hiburan</label>
+          <label><input type="radio" name="tujuan" value="Komunikasi"> Komunikasi</label>
+          <label><input type="radio" name="tujuan" value="Belajar"> Belajar</label>
+          <label><input type="radio" name="tujuan" value="Belanja"> Belanja</label>
+          <label><input type="radio" name="tujuan" value="Berita"> Berita</label>
+        </div>
+
+        <label for="pesan">Ceritakan pengalamanmu (misalnya pernah merasa FOMO?)</label>
+        <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis di sini..."></textarea>
+
+        <button type="submit">Kirim Survei</button>
+      </form>
+    </div>
+  </main>
+  <footer><p>&copy; 2026 Kelompok 14 — Komputer dan Masyarakat (TIF07) IAHN-TP Palangka Raya</p></footer>
+</body>
+</html>
