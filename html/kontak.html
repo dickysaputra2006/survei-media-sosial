@@ -31,6 +31,10 @@
     button { margin-top: 16px; background: #0e7490; color: white; border: none; padding: 10px 24px; border-radius: 4px; font-size: 16px; cursor: pointer; }
     button:hover { background: #155e75; }
     .sumber { font-size: 13px; color: #64748b; }
+    .popup-latar { display: none; position: fixed; inset: 0; background: rgba(15,23,42,0.5); align-items: center; justify-content: center; padding: 20px; }
+    .popup-latar.tampil { display: flex; }
+    .popup { background: white; border-radius: 8px; padding: 24px; max-width: 360px; width: 100%; text-align: center; box-shadow: 0 4px 16px rgba(0,0,0,0.2); }
+    .popup h3 { margin: 0 0 8px; color: #0e7490; }
     footer { text-align: center; padding: 15px; background: #0f4c57; color: white; margin-top: 30px; }
     @media (max-width: 600px) {
       nav a { display: inline-block; margin: 4px 8px; }
@@ -51,7 +55,7 @@
     <h2>Isi Survei Media Sosial</h2>
     <div class="kartu">
       <p>Bantu kami melengkapi data dengan mengisi survei singkat ini. Gunakan nama panggilan saja, tidak perlu nama lengkap.</p>
-      <form action="#" method="post">
+      <form id="form-survei" action="#" method="post">
         <label for="nama">Nama panggilan</label>
         <input type="text" id="nama" name="nama" placeholder="Contoh: Budi" required>
 
@@ -89,6 +93,27 @@
       </form>
     </div>
   </main>
+  <div class="popup-latar" id="popup-sukses">
+    <div class="popup">
+      <h3>Terima kasih!</h3>
+      <p>Survei kamu sudah terkirim.</p>
+      <button type="button" id="tutup-popup">Tutup</button>
+    </div>
+  </div>
+  <script>
+    // Form tidak dikirim ke server (website tanpa server), jadi setelah
+    // browser mengecek kolom wajib, cukup tampilkan pesan sukses lalu kosongkan form.
+    const form = document.getElementById("form-survei");
+    const popup = document.getElementById("popup-sukses");
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      popup.classList.add("tampil");
+      form.reset();
+    });
+    document.getElementById("tutup-popup").addEventListener("click", function () {
+      popup.classList.remove("tampil");
+    });
+  </script>
   <footer><p>&copy; 2026 Kelompok 14 — Komputer dan Masyarakat (TIF07) IAHN-TP Palangka Raya</p></footer>
 </body>
 </html>

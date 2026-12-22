@@ -84,7 +84,9 @@ Jika data responden diubah:
   tabel bisa digeser di dalam kotaknya sendiri.
 - kontak.html memakai input text, email, select, number, radio,
   textarea, dan tombol submit. Form belum menyimpan jawaban karena
-  website tidak memakai server (sesuai panduan).
+  website tidak memakai server (sesuai panduan). Setelah tombol Kirim
+  Survei diklik dan kolom wajib terisi, JavaScript singkat menampilkan
+  pop-up "Terima kasih" lalu mengosongkan form.
 
 ---------------------------------------------------------------------
 6. SUMBER DATA
